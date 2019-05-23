@@ -1,1 +1,1 @@
-[Notes-project class diagram](files/notes_project_class_diagram.pdf)
+![Notes_project class diagram](files/notes_project_class_diagram.jpg)[Notes-project class diagram](files/notes_project_class_diagram.pdf)
