@@ -1,0 +1,1 @@
+[Notes-project class diagram](files/notes_project_class_diagram.drawio)
